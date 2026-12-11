@@ -4,7 +4,10 @@
 Öğrenci Adı Soyadı:Kaan Ahmet YILMAZ
 
 
-Seçilen Senaryo: Senaryo B (Öğrenci Not Değerlendirme)
+Seçilen Senaryo: Senaryo B (Öğrenci Not Değerlendirme): Vize ve final notlarını alıp ağırlıklı
+ortalamayı hesaplayan, 40 altı ise "Kaldı", üstü ise harf notu aralığını belirten
+sistem.
+
 
 
 ## 1. Problem Tanımı ve Süreç
