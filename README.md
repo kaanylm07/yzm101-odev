@@ -27,7 +27,7 @@ BİTİR
 
 ## 3. Akış Şeması (Flowchart)
 
-Akış şeması.png
+https://github.com/kaanylm07/yzm101-odev/blob/main/ak%C4%B1%C5%9F%20%C5%9Femas%C4%B1.png
 
 
 ## 4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
