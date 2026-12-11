@@ -1,7 +1,11 @@
 # YZM101 - Ödev: Algoritma ve Dokümantasyon
 
+
 Öğrenci Adı Soyadı:Kaan Ahmet YILMAZ
+
+
 Seçilen Senaryo: Senaryo B (Öğrenci Not Değerlendirme)
+
 
 ## 1. Problem Tanımı ve Süreç
 
@@ -23,12 +27,14 @@ BİTİR
 
 ## 3. Akış Şeması (Flowchart)
 
-[Akış şeması.png]
+Akış şeması.png
+
 
 ## 4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
 
 - **Akış Şeması Aracı:** draw.io
 - **Kısa Değerlendirme:** 40 puan alt sınırını ayrı bir karar bloğu olarak ayırıp kalan harf notu aralıklarını akış şemasında çakışmasız şekilde hizalamak en çok dikkat gerektiren aşamaydı. Doğru karar sırasını kurduktan sonra sözde kod ile şema birebir örtüştü.
+
 
 ## 5. GitHub Depo Bağlantısı
 
